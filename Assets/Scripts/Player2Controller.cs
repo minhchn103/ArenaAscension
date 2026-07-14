@@ -41,10 +41,10 @@ public class Player2Controller : MonoBehaviour
         anim.SetFloat("Speed", Mathf.Abs(moveInput));
 
         if (moveInput > 0)
-            transform.localScale = new Vector3(3, 3, 3);
+            transform.localScale = new Vector3(4, 4, 4);
 
         if (moveInput < 0)
-            transform.localScale = new Vector3(-3, 3, 3);
+            transform.localScale = new Vector3(-4, 4, 4);
 
         if (Input.GetKeyDown(KeyCode.UpArrow) && isGrounded)
         {
