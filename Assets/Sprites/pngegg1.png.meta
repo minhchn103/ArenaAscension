@@ -1,0 +1,5282 @@
+fileFormatVersion: 2
+guid: 979ba2950f499c54abeae12752a67e54
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5544666956276367610
+    second: pngegg1_0
+  - first:
+      213: -3905860412398350458
+    second: pngegg1_1
+  - first:
+      213: -3589960678673670324
+    second: pngegg1_2
+  - first:
+      213: 9069332081316682010
+    second: pngegg1_3
+  - first:
+      213: 7423612619170194436
+    second: pngegg1_4
+  - first:
+      213: -8386262329699195000
+    second: pngegg1_5
+  - first:
+      213: -435768877626352895
+    second: pngegg1_6
+  - first:
+      213: 3657090216889316981
+    second: pngegg1_7
+  - first:
+      213: 3619928442272805531
+    second: pngegg1_8
+  - first:
+      213: 5384261264245959025
+    second: pngegg1_9
+  - first:
+      213: 8548775215551252181
+    second: pngegg1_10
+  - first:
+      213: -1703588414292015081
+    second: pngegg1_11
+  - first:
+      213: 707250368944942351
+    second: pngegg1_12
+  - first:
+      213: -8388120634604848996
+    second: pngegg1_13
+  - first:
+      213: 1029345804902616274
+    second: pngegg1_14
+  - first:
+      213: -5332384457614118460
+    second: pngegg1_15
+  - first:
+      213: 336174994716513197
+    second: pngegg1_16
+  - first:
+      213: -7674159124930623197
+    second: pngegg1_17
+  - first:
+      213: -1710124316227263258
+    second: pngegg1_18
+  - first:
+      213: -1885771315034895920
+    second: pngegg1_19
+  - first:
+      213: 6503720927615475911
+    second: pngegg1_20
+  - first:
+      213: -8515042256862556868
+    second: pngegg1_21
+  - first:
+      213: 3236238454310426358
+    second: pngegg1_22
+  - first:
+      213: 3811727054332474895
+    second: pngegg1_23
+  - first:
+      213: -4314009787292512713
+    second: pngegg1_24
+  - first:
+      213: -3691194430994249185
+    second: pngegg1_25
+  - first:
+      213: 3751843761216692884
+    second: pngegg1_26
+  - first:
+      213: -5532821386377983632
+    second: pngegg1_27
+  - first:
+      213: 3103706254805916620
+    second: pngegg1_28
+  - first:
+      213: 1849121661744396574
+    second: pngegg1_29
+  - first:
+      213: 4227688222001350240
+    second: pngegg1_30
+  - first:
+      213: 1498404421914838281
+    second: pngegg1_31
+  - first:
+      213: -1780055151215206748
+    second: pngegg1_32
+  - first:
+      213: -4163739810358450381
+    second: pngegg1_33
+  - first:
+      213: 5763939507268716908
+    second: pngegg1_34
+  - first:
+      213: -3397476766534723592
+    second: pngegg1_35
+  - first:
+      213: 8763310429793611429
+    second: pngegg1_36
+  - first:
+      213: -6079927749620951188
+    second: pngegg1_37
+  - first:
+      213: -152892778009432595
+    second: pngegg1_38
+  - first:
+      213: 5215946786883457414
+    second: pngegg1_39
+  - first:
+      213: 7071820295296619720
+    second: pngegg1_40
+  - first:
+      213: -7800204871719223982
+    second: pngegg1_41
+  - first:
+      213: -2539396360039529814
+    second: pngegg1_42
+  - first:
+      213: -6033018524395855840
+    second: pngegg1_43
+  - first:
+      213: -3120238727381378899
+    second: pngegg1_44
+  - first:
+      213: 8441043356853913166
+    second: pngegg1_45
+  - first:
+      213: 3768827383847916207
+    second: pngegg1_46
+  - first:
+      213: -3830026545864845177
+    second: pngegg1_47
+  - first:
+      213: -4395923685822931629
+    second: pngegg1_48
+  - first:
+      213: -2085879313291620275
+    second: pngegg1_49
+  - first:
+      213: 3993511546709646436
+    second: pngegg1_50
+  - first:
+      213: -2165172395861484383
+    second: pngegg1_51
+  - first:
+      213: -3865269210465787896
+    second: pngegg1_52
+  - first:
+      213: 1505888856742506745
+    second: pngegg1_53
+  - first:
+      213: 3652527771848405750
+    second: pngegg1_54
+  - first:
+      213: -8634751397947499815
+    second: pngegg1_55
+  - first:
+      213: -297947703200260078
+    second: pngegg1_56
+  - first:
+      213: 2439843425116557106
+    second: pngegg1_57
+  - first:
+      213: 7120223515228117806
+    second: pngegg1_58
+  - first:
+      213: -6520549763854665076
+    second: pngegg1_59
+  - first:
+      213: -5386423398554281635
+    second: pngegg1_60
+  - first:
+      213: -4767077204417623890
+    second: pngegg1_61
+  - first:
+      213: -8054878987397696555
+    second: pngegg1_62
+  - first:
+      213: 5358376828603106379
+    second: pngegg1_63
+  - first:
+      213: -4456042772530245308
+    second: pngegg1_64
+  - first:
+      213: 7776120751290387318
+    second: pngegg1_65
+  - first:
+      213: 1051401992853636618
+    second: pngegg1_66
+  - first:
+      213: -3538217323579919281
+    second: pngegg1_67
+  - first:
+      213: -2300945675883611311
+    second: pngegg1_68
+  - first:
+      213: -3078686491769043300
+    second: pngegg1_69
+  - first:
+      213: 5385831477139308921
+    second: pngegg1_70
+  - first:
+      213: 5100374768479062587
+    second: pngegg1_71
+  - first:
+      213: 2789491355098318737
+    second: pngegg1_72
+  - first:
+      213: -1742036787887518775
+    second: pngegg1_73
+  - first:
+      213: -7318199082236204463
+    second: pngegg1_74
+  - first:
+      213: 1264297753870297524
+    second: pngegg1_75
+  - first:
+      213: -3167095472983902326
+    second: pngegg1_76
+  - first:
+      213: -4282558093636630325
+    second: pngegg1_77
+  - first:
+      213: 1240346350867668757
+    second: pngegg1_78
+  - first:
+      213: -1344289404390481623
+    second: pngegg1_79
+  - first:
+      213: 308367347350141557
+    second: pngegg1_80
+  - first:
+      213: -6551272706620179366
+    second: pngegg1_81
+  - first:
+      213: 4609842270061193255
+    second: pngegg1_82
+  - first:
+      213: 5654610087610999805
+    second: pngegg1_83
+  - first:
+      213: -232776781584385322
+    second: pngegg1_84
+  - first:
+      213: 3044033842095064755
+    second: pngegg1_85
+  - first:
+      213: 8335056018565302465
+    second: pngegg1_86
+  - first:
+      213: -5228449896666387222
+    second: pngegg1_87
+  - first:
+      213: -5482295491046317229
+    second: pngegg1_88
+  - first:
+      213: -6308886653338755064
+    second: pngegg1_89
+  - first:
+      213: 968146499660543909
+    second: pngegg1_90
+  - first:
+      213: 5291048458832079857
+    second: pngegg1_91
+  - first:
+      213: 1492608684996597220
+    second: pngegg1_92
+  - first:
+      213: -1977660762689052564
+    second: pngegg1_93
+  - first:
+      213: -9103314345460397366
+    second: pngegg1_94
+  - first:
+      213: 7956533868944317925
+    second: pngegg1_95
+  - first:
+      213: -7199082519687320142
+    second: pngegg1_96
+  - first:
+      213: -3966675719606035364
+    second: pngegg1_97
+  - first:
+      213: 2813416552008097408
+    second: pngegg1_98
+  - first:
+      213: -2227462072829148264
+    second: pngegg1_99
+  - first:
+      213: -9212408198878182638
+    second: pngegg1_100
+  - first:
+      213: 8509153776525947055
+    second: pngegg1_101
+  - first:
+      213: -5137645497889800517
+    second: pngegg1_102
+  - first:
+      213: -5096112062284398594
+    second: pngegg1_103
+  - first:
+      213: 3414005263652559037
+    second: pngegg1_104
+  - first:
+      213: 4308656321655020205
+    second: pngegg1_105
+  - first:
+      213: 6386563288124309011
+    second: pngegg1_106
+  - first:
+      213: -6655776699878918050
+    second: pngegg1_107
+  - first:
+      213: 5229257647107669167
+    second: pngegg1_108
+  - first:
+      213: 4880654209198731759
+    second: pngegg1_109
+  - first:
+      213: -1773449010175903028
+    second: pngegg1_110
+  - first:
+      213: 3987960137306740363
+    second: pngegg1_111
+  - first:
+      213: 5750922434538414487
+    second: pngegg1_112
+  - first:
+      213: 5429463225358287593
+    second: pngegg1_113
+  - first:
+      213: 8898941445092699628
+    second: pngegg1_114
+  - first:
+      213: -4508881314302036888
+    second: pngegg1_115
+  - first:
+      213: -2534017189130933213
+    second: pngegg1_116
+  - first:
+      213: 1219079595434737274
+    second: pngegg1_117
+  - first:
+      213: -5319905855972335236
+    second: pngegg1_118
+  - first:
+      213: -3287454536550040813
+    second: pngegg1_119
+  - first:
+      213: -7143496852699545451
+    second: pngegg1_120
+  - first:
+      213: -4779545092254455213
+    second: pngegg1_121
+  - first:
+      213: -2820202528089321142
+    second: pngegg1_122
+  - first:
+      213: 2475291375437358984
+    second: pngegg1_123
+  - first:
+      213: -5705438279971570294
+    second: pngegg1_124
+  - first:
+      213: 420823527812685637
+    second: pngegg1_125
+  - first:
+      213: -2845529570124035950
+    second: pngegg1_126
+  - first:
+      213: 29588714349550609
+    second: pngegg1_127
+  - first:
+      213: -1687722241000056023
+    second: pngegg1_128
+  - first:
+      213: -5146972424174783383
+    second: pngegg1_129
+  - first:
+      213: -2705734011540958828
+    second: pngegg1_130
+  - first:
+      213: 552968522247397233
+    second: pngegg1_131
+  - first:
+      213: 5047796083162699553
+    second: pngegg1_132
+  - first:
+      213: -2817775780962623877
+    second: pngegg1_133
+  - first:
+      213: -3262792674944925572
+    second: pngegg1_134
+  - first:
+      213: 867123460089666095
+    second: pngegg1_135
+  - first:
+      213: 3977374515590936530
+    second: pngegg1_136
+  - first:
+      213: 7833478285972668182
+    second: pngegg1_137
+  - first:
+      213: -4485404718718109127
+    second: pngegg1_138
+  - first:
+      213: -3523785781121069407
+    second: pngegg1_139
+  - first:
+      213: -5187193323993634508
+    second: pngegg1_140
+  - first:
+      213: 7557777812183147123
+    second: pngegg1_141
+  - first:
+      213: 2440271684696200283
+    second: pngegg1_142
+  - first:
+      213: 2216499584627646234
+    second: pngegg1_143
+  - first:
+      213: -9127390653848821620
+    second: pngegg1_144
+  - first:
+      213: 7441270091021312644
+    second: pngegg1_145
+  - first:
+      213: -4301420341082447495
+    second: pngegg1_146
+  - first:
+      213: 641442984002170674
+    second: pngegg1_147
+  - first:
+      213: -4378388951135243304
+    second: pngegg1_148
+  - first:
+      213: -7015323936226327563
+    second: pngegg1_149
+  - first:
+      213: -1031196505815799517
+    second: pngegg1_150
+  - first:
+      213: -5405197240197539343
+    second: pngegg1_151
+  - first:
+      213: -3118135418410758280
+    second: pngegg1_152
+  - first:
+      213: 5524674588606891317
+    second: pngegg1_153
+  - first:
+      213: -176018000014846228
+    second: pngegg1_154
+  - first:
+      213: 1642213244676208134
+    second: pngegg1_155
+  - first:
+      213: 8736058454908871611
+    second: pngegg1_156
+  - first:
+      213: -8557891185077747343
+    second: pngegg1_157
+  - first:
+      213: -929440249914857317
+    second: pngegg1_158
+  - first:
+      213: 8923553890286721649
+    second: pngegg1_159
+  - first:
+      213: -4535950546634519586
+    second: pngegg1_160
+  - first:
+      213: 8656447998973107276
+    second: pngegg1_161
+  - first:
+      213: -7006253015360666486
+    second: pngegg1_162
+  - first:
+      213: 2913359686114665355
+    second: pngegg1_163
+  - first:
+      213: 4170494609886649681
+    second: pngegg1_164
+  - first:
+      213: -5764013902661239440
+    second: pngegg1_165
+  - first:
+      213: -8128811734700118792
+    second: pngegg1_166
+  - first:
+      213: 517349728143620733
+    second: pngegg1_167
+  - first:
+      213: -5151354979946231085
+    second: pngegg1_168
+  - first:
+      213: -6105358300511638799
+    second: pngegg1_169
+  - first:
+      213: 3662470819235433375
+    second: pngegg1_170
+  - first:
+      213: -5869251638672106113
+    second: pngegg1_171
+  - first:
+      213: -1510160095860896658
+    second: pngegg1_172
+  - first:
+      213: 3634458924233366076
+    second: pngegg1_173
+  - first:
+      213: -5159061130725643136
+    second: pngegg1_174
+  - first:
+      213: -2537491685701063330
+    second: pngegg1_175
+  - first:
+      213: 1528961637790961826
+    second: pngegg1_176
+  - first:
+      213: -6514025926985262897
+    second: pngegg1_177
+  - first:
+      213: 1118820079521025160
+    second: pngegg1_178
+  - first:
+      213: -6339832822892237463
+    second: pngegg1_179
+  - first:
+      213: 522595499914417537
+    second: pngegg1_180
+  - first:
+      213: 3466609309629845878
+    second: pngegg1_181
+  - first:
+      213: 3639857310735053230
+    second: pngegg1_182
+  - first:
+      213: 2190703337599446219
+    second: pngegg1_183
+  - first:
+      213: -6006103935132721887
+    second: pngegg1_184
+  - first:
+      213: 4523583169025205958
+    second: pngegg1_185
+  - first:
+      213: -5102064054914488609
+    second: pngegg1_186
+  - first:
+      213: 405623439603841105
+    second: pngegg1_187
+  - first:
+      213: 1191580239989040327
+    second: pngegg1_188
+  - first:
+      213: -2545951008909909893
+    second: pngegg1_189
+  - first:
+      213: 7831209847996496757
+    second: pngegg1_190
+  - first:
+      213: 7551787928472923017
+    second: pngegg1_191
+  - first:
+      213: -4769280874373870664
+    second: pngegg1_192
+  - first:
+      213: -5988712991634780112
+    second: pngegg1_193
+  - first:
+      213: 3009801431977669488
+    second: pngegg1_194
+  - first:
+      213: -7230604297360890194
+    second: pngegg1_195
+  - first:
+      213: 4069070117290192266
+    second: pngegg1_196
+  - first:
+      213: -408768331451195407
+    second: pngegg1_197
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pngegg1_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1347
+        width: 45
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af003b6483d92fc40800000000000000
+      internalID: 5544666956276367610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_1
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1347
+        width: 45
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f4cb826a89bc9c0800000000000000
+      internalID: -3905860412398350458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_2
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 1347
+        width: 45
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f190e78c5ed2ec0800000000000000
+      internalID: -3589960678673670324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_3
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1347
+        width: 45
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a195fe00a7dbcdd70800000000000000
+      internalID: 9069332081316682010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_4
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 1347
+        width: 45
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4042fbb5858f50760800000000000000
+      internalID: 7423612619170194436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_5
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 1347
+        width: 46
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8872a0de7d20e9b80800000000000000
+      internalID: -8386262329699195000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_6
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 1347
+        width: 46
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b19ecb386d3f9f0800000000000000
+      internalID: -435768877626352895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_7
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 1347
+        width: 46
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5767e391d2890c230800000000000000
+      internalID: 3657090216889316981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_8
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 1203
+        width: 54
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92f0023db19c3230800000000000000
+      internalID: 3619928442272805531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_9
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 1205
+        width: 66
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179a641c71db8ba40800000000000000
+      internalID: 5384261264245959025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_10
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1205
+        width: 80
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d68893e3c953a670800000000000000
+      internalID: 8548775215551252181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_11
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1203
+        width: 85
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71847aafc53ab58e0800000000000000
+      internalID: -1703588414292015081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_12
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1202
+        width: 73
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d2a30a678a0d900800000000000000
+      internalID: 707250368944942351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_13
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 1203
+        width: 58
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c98f04999b8679b80800000000000000
+      internalID: -8388120634604848996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_14
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1204
+        width: 55
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc424c4e88f84e00800000000000000
+      internalID: 1029345804902616274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_15
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 1202
+        width: 62
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1b81686909ff5b0800000000000000
+      internalID: -5332384457614118460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_16
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1067
+        width: 61
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3527660655aa400800000000000000
+      internalID: 336174994716513197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_17
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1070
+        width: 47
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32900b07fe8ef7590800000000000000
+      internalID: -7674159124930623197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_18
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 1069
+        width: 67
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e42489befa6448e0800000000000000
+      internalID: -1710124316227263258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_19
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1070
+        width: 71
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d949bfeaf464d5e0800000000000000
+      internalID: -1885771315034895920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_20
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1068
+        width: 64
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c06bc8b9bbd14a50800000000000000
+      internalID: 6503720927615475911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_21
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1068
+        width: 72
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d44489e2e74d980800000000000000
+      internalID: -8515042256862556868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_22
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1068
+        width: 68
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6d1a55abd69ec20800000000000000
+      internalID: 3236238454310426358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_23
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 1068
+        width: 57
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06bb3e7f89f5e430800000000000000
+      internalID: 3811727054332474895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_24
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 915
+        width: 66
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e0fde74fe8124c0800000000000000
+      internalID: -4314009787292512713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_25
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 915
+        width: 94
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a00b7c83e36ccc0800000000000000
+      internalID: -3691194430994249185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_26
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 915
+        width: 76
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4922610d50a311430800000000000000
+      internalID: 3751843761216692884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_27
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 915
+        width: 77
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079814363487733b0800000000000000
+      internalID: -5532821386377983632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_28
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 915
+        width: 65
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb5dd40564921b20800000000000000
+      internalID: 3103706254805916620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_29
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 915
+        width: 51
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1931c2ba5669a910800000000000000
+      internalID: 1849121661744396574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_30
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 873
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0664e75e904cbaa30800000000000000
+      internalID: 4227688222001350240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_31
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 873
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905cb1202e66bc410800000000000000
+      internalID: 1498404421914838281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_32
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 873
+        width: 40
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae96376549fb47e0800000000000000
+      internalID: -1780055151215206748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_33
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 873
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337ae62f3bc6736c0800000000000000
+      internalID: -4163739810358450381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_34
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 873
+        width: 39
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6987957170adff40800000000000000
+      internalID: 5763939507268716908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_35
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 767
+        width: 63
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f71e06a1ecb9d0d0800000000000000
+      internalID: -3397476766534723592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_36
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 767
+        width: 112
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aee258e7688d9970800000000000000
+      internalID: 8763310429793611429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_37
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 767
+        width: 83
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c679dcface1cf9ba0800000000000000
+      internalID: -6079927749620951188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_38
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 767
+        width: 82
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded660614d0d0edf0800000000000000
+      internalID: -152892778009432595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_39
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 767
+        width: 54
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6815787a7f3c26840800000000000000
+      internalID: 5215946786883457414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_40
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 767
+        width: 48
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c49d882717242260800000000000000
+      internalID: 7071820295296619720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_41
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 691
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d77e51ffa10c390800000000000000
+      internalID: -7800204871719223982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_42
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 729
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa28ceff67042ccd0800000000000000
+      internalID: -2539396360039529814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_43
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 739
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020a80acd99664ca0800000000000000
+      internalID: -6033018524395855840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_44
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 739
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da81400c86fa2b4d0800000000000000
+      internalID: -3120238727381378899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_45
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 739
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46c2f2e53c942570800000000000000
+      internalID: 8441043356853913166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_46
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 739
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2150a99809d4430800000000000000
+      internalID: 3768827383847916207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_47
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 739
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 788d86d162309dac0800000000000000
+      internalID: -3830026545864845177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_48
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 739
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d5cc6c2ba8ef2c0800000000000000
+      internalID: -4395923685822931629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_49
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 739
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40dae6e0d77d03e0800000000000000
+      internalID: -2085879313291620275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_50
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 739
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46c9c0cd79dcb6730800000000000000
+      internalID: 3993511546709646436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_51
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 739
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1acd1337d23c3f1e0800000000000000
+      internalID: -2165172395861484383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_52
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 739
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800aee4d12ecb5ac0800000000000000
+      internalID: -3865269210465787896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_53
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 739
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f03b59cfedf5e410800000000000000
+      internalID: 1505888856742506745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_54
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 739
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2f54518a260b230800000000000000
+      internalID: 3652527771848405750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_55
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 623
+        width: 87
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da18893a533b2880800000000000000
+      internalID: -8634751397947499815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_56
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 623
+        width: 110
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 210ea1d742a7ddbf0800000000000000
+      internalID: -297947703200260078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_57
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 623
+        width: 60
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f05a51ba01cd120800000000000000
+      internalID: 2439843425116557106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_58
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 623
+        width: 56
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b1e82009d10d260800000000000000
+      internalID: 7120223515228117806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_59
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 712
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8a7f21898a5285a0800000000000000
+      internalID: -6520549763854665076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_60
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 712
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59d15f15749f35b0800000000000000
+      internalID: -5386423398554281635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_61
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 712
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea843d52a80f7ddb0800000000000000
+      internalID: -4767077204417623890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_62
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 712
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3f66fcc32573090800000000000000
+      internalID: -8054878987397696555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_63
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 712
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b448291f557cc5a40800000000000000
+      internalID: 5358376828603106379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_64
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 712
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441536f15b4f822c0800000000000000
+      internalID: -4456042772530245308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_65
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 712
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b0537af945aeb60800000000000000
+      internalID: 7776120751290387318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_66
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 712
+        width: 5
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06cd2cba84579e00800000000000000
+      internalID: 1051401992853636618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_67
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 712
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44b2e9271ab5eec0800000000000000
+      internalID: -3538217323579919281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_68
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 709
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b7c7549166110e0800000000000000
+      internalID: -2300945675883611311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_69
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 712
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96005382fe4645d0800000000000000
+      internalID: -3078686491769043300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_70
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 712
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971810f61315eba40800000000000000
+      internalID: 5385831477139308921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_71
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 712
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a4f8834db28c640800000000000000
+      internalID: 5100374768479062587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_72
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 712
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19788acab9346b620800000000000000
+      internalID: 2789491355098318737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_73
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 712
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb4d4865ca03d7e0800000000000000
+      internalID: -1742036787887518775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_74
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 712
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15aa8bb45b8807a90800000000000000
+      internalID: -7318199082236204463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_75
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 712
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b963cdcb10bb8110800000000000000
+      internalID: 1264297753870297524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_76
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 709
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a87fb0382773c04d0800000000000000
+      internalID: -3167095472983902326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_77
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 712
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc880d29a1c4194c0800000000000000
+      internalID: -4282558093636630325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_78
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 610
+        width: 80
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f5be93f68963110800000000000000
+      internalID: 1240346350867668757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_79
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 622
+        width: 68
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921ebf7b8ef185de0800000000000000
+      internalID: -1344289404390481623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_80
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 696
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a7227f77a874400800000000000000
+      internalID: 308367347350141557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_81
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 696
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c3137fe243515a0800000000000000
+      internalID: -6551272706620179366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_82
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 694
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728e391ee1379ff30800000000000000
+      internalID: 4609842270061193255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_83
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 696
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3e46f4ae5397e40800000000000000
+      internalID: 5654610087610999805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_84
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 696
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da34bd10c205ccf0800000000000000
+      internalID: -232776781584385322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_85
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 696
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b60852c6a49e3a20800000000000000
+      internalID: 3044033842095064755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_86
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 693
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c80191b9411ca370800000000000000
+      internalID: 8335056018565302465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_87
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 696
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeca54f3580d077b0800000000000000
+      internalID: -5228449896666387222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_88
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 696
+        width: 4
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353657e1c49fae3b0800000000000000
+      internalID: -5482295491046317229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_89
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 696
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8006a83c3055278a0800000000000000
+      internalID: -6308886653338755064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_90
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 696
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a7fdcaac1c8f6d00800000000000000
+      internalID: 968146499660543909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_91
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 696
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb60164a849d6940800000000000000
+      internalID: 5291048458832079857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_92
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 696
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e592e9d0bfc6b410800000000000000
+      internalID: 1492608684996597220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_93
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 696
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c60e0b1b300fd84e0800000000000000
+      internalID: -1977660762689052564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_94
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 696
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca8d1095d78aa180800000000000000
+      internalID: -9103314345460397366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_95
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 471
+        width: 70
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed5ac5f5694b6e60800000000000000
+      internalID: 7956533868944317925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_96
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 471
+        width: 105
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd20593798b71c90800000000000000
+      internalID: -7199082519687320142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_97
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 471
+        width: 130
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c17b9037983f8c0800000000000000
+      internalID: -3966675719606035364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_98
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 471
+        width: 133
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e95aba2734b0720800000000000000
+      internalID: 2813416552008097408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_99
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 471
+        width: 120
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8930d5edb077611e0800000000000000
+      internalID: -2227462072829148264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_100
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 471
+        width: 78
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21348f37d83f62080800000000000000
+      internalID: -9212408198878182638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_101
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 398
+        width: 49
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0b00db646961670800000000000000
+      internalID: 8509153776525947055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_102
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 451
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbeb46cd3aa63b8b0800000000000000
+      internalID: -5137645497889800517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_103
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 448
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff74f76419f649b0800000000000000
+      internalID: -5096112062284398594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_104
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 448
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db81359f2bbf06f20800000000000000
+      internalID: 3414005263652559037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_105
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 451
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa1d77a81c6bcb30800000000000000
+      internalID: 4308656321655020205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_106
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 451
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e333c1971a1a850800000000000000
+      internalID: 6386563288124309011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_107
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 451
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e583563fa5ee1a3a0800000000000000
+      internalID: -6655776699878918050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_108
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 448
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: facf8decf1e029840800000000000000
+      internalID: 5229257647107669167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_109
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 300
+        width: 99
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe13ecaf4219bb340800000000000000
+      internalID: 4880654209198731759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_110
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 308
+        width: 88
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca723975817367e0800000000000000
+      internalID: -1773449010175903028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_111
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 430
+        width: 124
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b861692ad94185730800000000000000
+      internalID: 3987960137306740363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_112
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 433
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791ac790c716fcf40800000000000000
+      internalID: 5750922434538414487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_113
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 433
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e207847904595b40800000000000000
+      internalID: 5429463225358287593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_114
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 433
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced60cf78146f7b70800000000000000
+      internalID: 8898941445092699628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_115
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 433
+        width: 5
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86471ae655c3d61c0800000000000000
+      internalID: -4508881314302036888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_116
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 308
+        width: 75
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ced13dacc55dcd0800000000000000
+      internalID: -2534017189130933213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_117
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 417
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e70dede6a0be010800000000000000
+      internalID: 1219079595434737274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_118
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 417
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71af306fc5eb26b0800000000000000
+      internalID: -5319905855972335236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_119
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 417
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b30b5448d9062d0800000000000000
+      internalID: -3287454536550040813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_120
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 417
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59009b8d5733ddc90800000000000000
+      internalID: -7143496852699545451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_121
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 414
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a263ccf05abadb0800000000000000
+      internalID: -4779545092254455213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_122
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 417
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41d3962eb0acd8d0800000000000000
+      internalID: -2820202528089321142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_123
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 417
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887288c24600a5220800000000000000
+      internalID: 2475291375437358984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_124
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 417
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8df062fc1632d0b0800000000000000
+      internalID: -5705438279971570294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_125
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 415
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fd668d4c017d500800000000000000
+      internalID: 420823527812685637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_126
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 414
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29803e6aee5a288d0800000000000000
+      internalID: -2845529570124035950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_127
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 417
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c5a2867ce196000800000000000000
+      internalID: 29588714349550609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_128
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 417
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b5aa150910498e0800000000000000
+      internalID: -1687722241000056023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_129
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 417
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964b45c99d74298b0800000000000000
+      internalID: -5146972424174783383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_130
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 417
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4919869804d437ad0800000000000000
+      internalID: -2705734011540958828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_131
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 417
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17f5784f0f98ca700800000000000000
+      internalID: 552968522247397233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_132
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 301
+        width: 98
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12755831bcf5d0640800000000000000
+      internalID: 5047796083162699553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_133
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 383
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e160f3bdf35e8d0800000000000000
+      internalID: -2817775780962623877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_134
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 398
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c704922695b38b2d0800000000000000
+      internalID: -3262792674944925572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_135
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 401
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a5d075134a80c00800000000000000
+      internalID: 867123460089666095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_136
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 401
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d73d748c09723730800000000000000
+      internalID: 3977374515590936530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_137
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 401
+        width: 5
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ff22f5ffa16bc60800000000000000
+      internalID: 7833478285972668182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_138
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 401
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a32fa4c24a0c1c0800000000000000
+      internalID: -4485404718718109127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_139
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 398
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aec4bb708ff81fc0800000000000000
+      internalID: -3523785781121069407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_140
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 401
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439e41e97236308b0800000000000000
+      internalID: -5187193323993634508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_141
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 401
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372618a90ee92e860800000000000000
+      internalID: 7557777812183147123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_142
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 401
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b54d2c90b269dd120800000000000000
+      internalID: 2440271684696200283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_143
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 401
+        width: 4
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f1882f0a692ce10800000000000000
+      internalID: 2216499584627646234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_144
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 401
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80ee1f2f8ef45180800000000000000
+      internalID: -9127390653848821620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_145
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 401
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4826015e8b3b44760800000000000000
+      internalID: 7441270091021312644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_146
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 401
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971242c5df84e44c0800000000000000
+      internalID: -4301420341082447495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_147
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 307
+        width: 49
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23fad15defcd6e800800000000000000
+      internalID: 641442984002170674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_148
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 305
+        width: 45
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3b6175276dc33c0800000000000000
+      internalID: -4378388951135243304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_149
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 310
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f34fec7c0094ae90800000000000000
+      internalID: -7015323936226327563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_150
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 143
+        width: 64
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329a931dd3470b1f0800000000000000
+      internalID: -1031196505815799517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_151
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 143
+        width: 49
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f99a1d7fb1ecf4b0800000000000000
+      internalID: -5405197240197539343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_152
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 143
+        width: 65
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f00188b582ab4d0800000000000000
+      internalID: -3118135418410758280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_153
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 143
+        width: 68
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5358a8174469bac40800000000000000
+      internalID: 5524674588606891317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_154
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 143
+        width: 77
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce65a03cf88ae8df0800000000000000
+      internalID: -176018000014846228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_155
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 143
+        width: 80
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606fd56ce305ac610800000000000000
+      internalID: 1642213244676208134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_156
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 144
+        width: 65
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb324ed01e6bc3970800000000000000
+      internalID: 8736058454908871611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_157
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 81
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1718efe0f434c3980800000000000000
+      internalID: -8557891185077747343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_158
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 87
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98efdf5407f913f0800000000000000
+      internalID: -929440249914857317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_159
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 84
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a5894fbf4d6db70800000000000000
+      internalID: 8923553890286721649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_160
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 83
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb4c15a2011d01c0800000000000000
+      internalID: -4535950546634519586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_161
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 81
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cde6b5791e12870800000000000000
+      internalID: 8656447998973107276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_162
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 87
+        width: 10
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a840be4d00ac4ce90800000000000000
+      internalID: -7006253015360666486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_163
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 83
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83eec9e2355e6820800000000000000
+      internalID: 2913359686114665355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_164
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 81
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d99ff50c290e930800000000000000
+      internalID: 4170494609886649681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_165
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 86
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07db67305eb1200b0800000000000000
+      internalID: -5764013902661239440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_166
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 83
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc2c2babc8a03f80800000000000000
+      internalID: -8128811734700118792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_167
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 81
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a35a236defd2700800000000000000
+      internalID: 517349728143620733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_168
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 86
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da8d5450f5b288b0800000000000000
+      internalID: -5151354979946231085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_169
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 83
+        width: 28
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa658729f8654ba0800000000000000
+      internalID: -6105358300511638799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_170
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 81
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b03c43ec5b3d230800000000000000
+      internalID: 3662470819235433375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_171
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 86
+        width: 16
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7dd1933bba3c8ea0800000000000000
+      internalID: -5869251638672106113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_172
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 82
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ccd3cd465da0be0800000000000000
+      internalID: -1510160095860896658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_173
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 81
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a9da9a221307230800000000000000
+      internalID: 3634458924233366076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_174
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 82
+        width: 48
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08ca2984c355768b0800000000000000
+      internalID: -5159061130725643136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_175
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 81
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5de74d81c409ccd0800000000000000
+      internalID: -2537491685701063330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_176
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 84
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0dabf3286f73510800000000000000
+      internalID: 1528961637790961826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_177
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 82
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8db54aee78995a0800000000000000
+      internalID: -6514025926985262897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_178
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 81
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ccc6f3fe8d68f00800000000000000
+      internalID: 1118820079521025160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_179
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 81
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d652033a36408a0800000000000000
+      internalID: -6339832822892237463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_180
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 81
+        width: 67
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185dd9d96d1a04700800000000000000
+      internalID: 522595499914417537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_181
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 81
+        width: 67
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6719c8bdccedb1030800000000000000
+      internalID: 3466609309629845878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_182
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 81
+        width: 69
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1b87770fe538230800000000000000
+      internalID: 3639857310735053230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_183
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 81
+        width: 68
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcca0e52411f66e10800000000000000
+      internalID: 2190703337599446219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_184
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 9
+        width: 68
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d965eea4806aca0800000000000000
+      internalID: -6006103935132721887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_185
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 81
+        width: 68
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6eeaddceef6ce30800000000000000
+      internalID: 4523583169025205958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_186
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6688126c3d139b0800000000000000
+      internalID: -5102064054914488609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_187
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158b8268e5011a500800000000000000
+      internalID: 405623439603841105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_188
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4ebed3ae7598010800000000000000
+      internalID: 1191580239989040327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_189
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b70a062eb07faacd0800000000000000
+      internalID: -2545951008909909893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_190
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b3f5f7ddb0eac60800000000000000
+      internalID: 7831209847996496757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_191
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b26bf1c175dc860800000000000000
+      internalID: 7551787928472923017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_192
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb81e0405c10ddb0800000000000000
+      internalID: -4769280874373870664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_193
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03097df7341d3eca0800000000000000
+      internalID: -5988712991634780112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_194
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073bd7da476f4c920800000000000000
+      internalID: 3009801431977669488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_195
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6246073bbb7ab90800000000000000
+      internalID: -7230604297360890194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_196
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 9
+        width: 68
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d2d3b76bd387830800000000000000
+      internalID: 4069070117290192266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pngegg1_197
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 9
+        width: 67
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff1c684e53c35af0800000000000000
+      internalID: -408768331451195407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1c00dc109f348b54fa5e2665d8cbcadd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: True
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      pngegg1_0: 5544666956276367610
+      pngegg1_1: -3905860412398350458
+      pngegg1_10: 8548775215551252181
+      pngegg1_100: -9212408198878182638
+      pngegg1_101: 8509153776525947055
+      pngegg1_102: -5137645497889800517
+      pngegg1_103: -5096112062284398594
+      pngegg1_104: 3414005263652559037
+      pngegg1_105: 4308656321655020205
+      pngegg1_106: 6386563288124309011
+      pngegg1_107: -6655776699878918050
+      pngegg1_108: 5229257647107669167
+      pngegg1_109: 4880654209198731759
+      pngegg1_11: -1703588414292015081
+      pngegg1_110: -1773449010175903028
+      pngegg1_111: 3987960137306740363
+      pngegg1_112: 5750922434538414487
+      pngegg1_113: 5429463225358287593
+      pngegg1_114: 8898941445092699628
+      pngegg1_115: -4508881314302036888
+      pngegg1_116: -2534017189130933213
+      pngegg1_117: 1219079595434737274
+      pngegg1_118: -5319905855972335236
+      pngegg1_119: -3287454536550040813
+      pngegg1_12: 707250368944942351
+      pngegg1_120: -7143496852699545451
+      pngegg1_121: -4779545092254455213
+      pngegg1_122: -2820202528089321142
+      pngegg1_123: 2475291375437358984
+      pngegg1_124: -5705438279971570294
+      pngegg1_125: 420823527812685637
+      pngegg1_126: -2845529570124035950
+      pngegg1_127: 29588714349550609
+      pngegg1_128: -1687722241000056023
+      pngegg1_129: -5146972424174783383
+      pngegg1_13: -8388120634604848996
+      pngegg1_130: -2705734011540958828
+      pngegg1_131: 552968522247397233
+      pngegg1_132: 5047796083162699553
+      pngegg1_133: -2817775780962623877
+      pngegg1_134: -3262792674944925572
+      pngegg1_135: 867123460089666095
+      pngegg1_136: 3977374515590936530
+      pngegg1_137: 7833478285972668182
+      pngegg1_138: -4485404718718109127
+      pngegg1_139: -3523785781121069407
+      pngegg1_14: 1029345804902616274
+      pngegg1_140: -5187193323993634508
+      pngegg1_141: 7557777812183147123
+      pngegg1_142: 2440271684696200283
+      pngegg1_143: 2216499584627646234
+      pngegg1_144: -9127390653848821620
+      pngegg1_145: 7441270091021312644
+      pngegg1_146: -4301420341082447495
+      pngegg1_147: 641442984002170674
+      pngegg1_148: -4378388951135243304
+      pngegg1_149: -7015323936226327563
+      pngegg1_15: -5332384457614118460
+      pngegg1_150: -1031196505815799517
+      pngegg1_151: -5405197240197539343
+      pngegg1_152: -3118135418410758280
+      pngegg1_153: 5524674588606891317
+      pngegg1_154: -176018000014846228
+      pngegg1_155: 1642213244676208134
+      pngegg1_156: 8736058454908871611
+      pngegg1_157: -8557891185077747343
+      pngegg1_158: -929440249914857317
+      pngegg1_159: 8923553890286721649
+      pngegg1_16: 336174994716513197
+      pngegg1_160: -4535950546634519586
+      pngegg1_161: 8656447998973107276
+      pngegg1_162: -7006253015360666486
+      pngegg1_163: 2913359686114665355
+      pngegg1_164: 4170494609886649681
+      pngegg1_165: -5764013902661239440
+      pngegg1_166: -8128811734700118792
+      pngegg1_167: 517349728143620733
+      pngegg1_168: -5151354979946231085
+      pngegg1_169: -6105358300511638799
+      pngegg1_17: -7674159124930623197
+      pngegg1_170: 3662470819235433375
+      pngegg1_171: -5869251638672106113
+      pngegg1_172: -1510160095860896658
+      pngegg1_173: 3634458924233366076
+      pngegg1_174: -5159061130725643136
+      pngegg1_175: -2537491685701063330
+      pngegg1_176: 1528961637790961826
+      pngegg1_177: -6514025926985262897
+      pngegg1_178: 1118820079521025160
+      pngegg1_179: -6339832822892237463
+      pngegg1_18: -1710124316227263258
+      pngegg1_180: 522595499914417537
+      pngegg1_181: 3466609309629845878
+      pngegg1_182: 3639857310735053230
+      pngegg1_183: 2190703337599446219
+      pngegg1_184: -6006103935132721887
+      pngegg1_185: 4523583169025205958
+      pngegg1_186: -5102064054914488609
+      pngegg1_187: 405623439603841105
+      pngegg1_188: 1191580239989040327
+      pngegg1_189: -2545951008909909893
+      pngegg1_19: -1885771315034895920
+      pngegg1_190: 7831209847996496757
+      pngegg1_191: 7551787928472923017
+      pngegg1_192: -4769280874373870664
+      pngegg1_193: -5988712991634780112
+      pngegg1_194: 3009801431977669488
+      pngegg1_195: -7230604297360890194
+      pngegg1_196: 4069070117290192266
+      pngegg1_197: -408768331451195407
+      pngegg1_2: -3589960678673670324
+      pngegg1_20: 6503720927615475911
+      pngegg1_21: -8515042256862556868
+      pngegg1_22: 3236238454310426358
+      pngegg1_23: 3811727054332474895
+      pngegg1_24: -4314009787292512713
+      pngegg1_25: -3691194430994249185
+      pngegg1_26: 3751843761216692884
+      pngegg1_27: -5532821386377983632
+      pngegg1_28: 3103706254805916620
+      pngegg1_29: 1849121661744396574
+      pngegg1_3: 9069332081316682010
+      pngegg1_30: 4227688222001350240
+      pngegg1_31: 1498404421914838281
+      pngegg1_32: -1780055151215206748
+      pngegg1_33: -4163739810358450381
+      pngegg1_34: 5763939507268716908
+      pngegg1_35: -3397476766534723592
+      pngegg1_36: 8763310429793611429
+      pngegg1_37: -6079927749620951188
+      pngegg1_38: -152892778009432595
+      pngegg1_39: 5215946786883457414
+      pngegg1_4: 7423612619170194436
+      pngegg1_40: 7071820295296619720
+      pngegg1_41: -7800204871719223982
+      pngegg1_42: -2539396360039529814
+      pngegg1_43: -6033018524395855840
+      pngegg1_44: -3120238727381378899
+      pngegg1_45: 8441043356853913166
+      pngegg1_46: 3768827383847916207
+      pngegg1_47: -3830026545864845177
+      pngegg1_48: -4395923685822931629
+      pngegg1_49: -2085879313291620275
+      pngegg1_5: -8386262329699195000
+      pngegg1_50: 3993511546709646436
+      pngegg1_51: -2165172395861484383
+      pngegg1_52: -3865269210465787896
+      pngegg1_53: 1505888856742506745
+      pngegg1_54: 3652527771848405750
+      pngegg1_55: -8634751397947499815
+      pngegg1_56: -297947703200260078
+      pngegg1_57: 2439843425116557106
+      pngegg1_58: 7120223515228117806
+      pngegg1_59: -6520549763854665076
+      pngegg1_6: -435768877626352895
+      pngegg1_60: -5386423398554281635
+      pngegg1_61: -4767077204417623890
+      pngegg1_62: -8054878987397696555
+      pngegg1_63: 5358376828603106379
+      pngegg1_64: -4456042772530245308
+      pngegg1_65: 7776120751290387318
+      pngegg1_66: 1051401992853636618
+      pngegg1_67: -3538217323579919281
+      pngegg1_68: -2300945675883611311
+      pngegg1_69: -3078686491769043300
+      pngegg1_7: 3657090216889316981
+      pngegg1_70: 5385831477139308921
+      pngegg1_71: 5100374768479062587
+      pngegg1_72: 2789491355098318737
+      pngegg1_73: -1742036787887518775
+      pngegg1_74: -7318199082236204463
+      pngegg1_75: 1264297753870297524
+      pngegg1_76: -3167095472983902326
+      pngegg1_77: -4282558093636630325
+      pngegg1_78: 1240346350867668757
+      pngegg1_79: -1344289404390481623
+      pngegg1_8: 3619928442272805531
+      pngegg1_80: 308367347350141557
+      pngegg1_81: -6551272706620179366
+      pngegg1_82: 4609842270061193255
+      pngegg1_83: 5654610087610999805
+      pngegg1_84: -232776781584385322
+      pngegg1_85: 3044033842095064755
+      pngegg1_86: 8335056018565302465
+      pngegg1_87: -5228449896666387222
+      pngegg1_88: -5482295491046317229
+      pngegg1_89: -6308886653338755064
+      pngegg1_9: 5384261264245959025
+      pngegg1_90: 968146499660543909
+      pngegg1_91: 5291048458832079857
+      pngegg1_92: 1492608684996597220
+      pngegg1_93: -1977660762689052564
+      pngegg1_94: -9103314345460397366
+      pngegg1_95: 7956533868944317925
+      pngegg1_96: -7199082519687320142
+      pngegg1_97: -3966675719606035364
+      pngegg1_98: 2813416552008097408
+      pngegg1_99: -2227462072829148264
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
